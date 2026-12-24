@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+ <string name="app_name">AirPointerX</string>
+ <string name="accessibility_service_name">AirPointerX TV Control</string>
+ <string name="accessibility_description">Shows the AirPointerX pointer and performs touch gestures or text insertion requested by a paired phone on the local network.</string>
+</resources>
